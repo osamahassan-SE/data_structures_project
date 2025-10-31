@@ -1,0 +1,32 @@
+# ملفات NetBeans
+/nbproject/private/
+/nbproject/
+/build/
+/nbbuild/
+/dist/
+/nbdist/
+/.nb-gradle/
+
+# ملفات المترجم
+
+*.jar
+*.war
+*.ear
+
+# ملفات النظام
+.DS_Store
+Thumbs.db
+
+# ملفات السجل
+*.log
+
+# مجلدات البناء
+target/
+bin/
+out/
+build/
+
+# ملفات IDE الأخرى
+.idea/
+*.iml
+.vscode/
